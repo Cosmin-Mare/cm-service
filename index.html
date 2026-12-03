@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#120d0a" />
+    <meta name="theme-color" content="#f5efe6" />
     <!-- URL canonic: https://cmservice.ro/ — include „Social Image.png” la deploy pentru previzualizări social. -->
     <link rel="canonical" href="https://cmservice.ro/" />
     <link rel="alternate" hreflang="ro-RO" href="https://cmservice.ro/" />
@@ -159,6 +159,47 @@
             },
             "worksFor": { "@id": "https://cmservice.ro/#business" },
             "jobTitle": "Tehnician service PC și laptop"
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://cmservice.ro/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Cât costă diagnosticul?",
+                "acceptedAnswer": { "@type": "Answer", "text": "La reparații, diagnosticul e gratuit. Îți spun ce e stricat, ce merită schimbat și cât costă înainte de orice cost. Dacă nu ești de acord cu prețul, nu plătești nimic." }
+              },
+              {
+                "@type": "Question",
+                "name": "Piesele sunt incluse în preț?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Nu. Prețurile de pe site sunt pentru manoperă. Piesele, de exemplu SSD-ul, se plătesc separat. Dacă vrei să le cumperi tu, te ajut să alegi unele compatibile cu modelul tău." }
+              },
+              {
+                "@type": "Question",
+                "name": "Cât durează o reparație?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Depinde de problemă și de piese. După diagnostic îți spun cât durează, împreună cu prețul, ca să știi de la început când îți primești dispozitivul înapoi." }
+              },
+              {
+                "@type": "Question",
+                "name": "Îmi pierd datele?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Înainte de orice reinstalare stabilim ce fișiere păstrăm și fac backup. La final îți explic ce s-a mutat sau ce s-a recreat." }
+              },
+              {
+                "@type": "Question",
+                "name": "Merită reparat un laptop vechi?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Uneori da, alteori nu. Îți pun opțiunile pe masă, cu buget și durată de viață estimată, fără presiune. Multe laptopuri lente revin la viață cu o curățare și un SSD; dacă reparația nu merită, îți spun direct." }
+              },
+              {
+                "@type": "Question",
+                "name": "Unde las dispozitivul și când lucrezi?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Lucrez luni–sâmbătă, 9–18, cu programare. Predarea și ridicarea le stabilim la telefon sau pe mesaj, în Dej sau într-un punct convenabil din zonă." }
+              },
+              {
+                "@type": "Question",
+                "name": "Repari și console?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Da: PlayStation, Xbox și Nintendo. Curățare internă, pastă termică nouă, probleme de disc sau HDMI și erori la pornire." }
+              }
+            ]
           }
         ]
       }
@@ -170,14 +211,9 @@
     <header class="site-header" id="siteHeader">
       <nav class="nav" id="nav" aria-label="Navigare principală">
         <div class="nav-inner">
-          <a href="#hero" class="nav-logo" aria-label="CM Service, începutul paginii">
-            <img
-              class="nav-logo-img"
-              src="Logo Transparent Dark Brown BG.svg"
-              width="40"
-              height="40"
-              alt="Logo CM Service"
-            />
+          <a href="#hero" class="nav-logo" aria-label="CM Service, pagina principală">
+            <img class="nav-logo-img" src="/Logo Transparent White BG.svg" width="38" height="38" alt="" />
+            <span class="nav-wordmark">CM Service</span>
           </a>
           <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Meniu">
             <span></span>
@@ -185,11 +221,12 @@
             <span></span>
           </button>
           <ul class="nav-links" id="navLinks">
-            <li><a href="#despre" data-nav="despre">Despre</a></li>
-            <li><a href="#servicii" data-nav="servicii">Servicii</a></li>
-            <li><a href="#cum-lucram" data-nav="cum-lucram">Cum lucrăm</a></li>
-            <li><a href="#recenzii" data-nav="recenzii">Recenzii</a></li>
-            <li class="nav-links-cta"><a href="#contact" class="nav-cta" data-nav="contact">Contact</a></li>
+            <li><a href="#servicii">Servicii</a></li>
+            <li><a href="#recenzii">Recenzii</a></li>
+            <li><a href="#despre">Despre</a></li>
+            <li><a href="#intrebari">Întrebări</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a class="nav-cta" href="tel:+40750204780">Sună: 0750 204 780</a></li>
           </ul>
         </div>
       </nav>
@@ -197,542 +234,421 @@
 
     <main id="main">
       <section class="hero" id="hero" aria-labelledby="hero-heading">
-        <div class="container hero-content">
-          <p class="hero-tagline">Dej · județul Cluj</p>
-          <h1 class="hero-title" id="hero-heading">CM Service — reparații PC și laptop în Dej</h1>
-          <p class="hero-lead">
-            Îți spun direct ce merită reparat, cât costă și cât durează — fără jargon, fără presiune. PC, laptop și
-            consolă, în Dej și împrejurimi.
-          </p>
-          <div class="hero-ctas">
-            <a class="btn btn-primary" href="#contact">Hai să vorbim</a>
-            <a class="btn btn-secondary" href="#recenzii">Recenzii</a>
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Service PC, laptop și console · Dej, Cluj</p>
+              <h1 class="hero-title" id="hero-heading">Reparații PC și laptop în Dej, <em>cu diagnostic gratuit</em></h1>
+              <p class="hero-lead">
+                Îți spun direct ce merită reparat, cât costă și cât durează — fără jargon, fără presiune. Vorbești cu mine,
+                cel care repară.
+              </p>
+              <div class="hero-ctas">
+                <a class="btn btn-primary" href="tel:+40750204780">Sună: 0750 204 780</a>
+                <a class="btn btn-secondary" href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </div>
+            <aside class="ticket" aria-label="Exemplu de fișă de service">
+              <p class="ticket-head"><span>Fișă de service</span><span>Exemplu</span></p>
+              <dl class="ticket-rows">
+                <div>
+                  <dt>Problemă</dt>
+                  <dd>Laptopul se încinge și se oprește singur</dd>
+                </div>
+                <div>
+                  <dt>Diagnostic <span class="ticket-tag">Gratuit</span></dt>
+                  <dd>Praf în răcire, pastă termică uscată</dd>
+                </div>
+                <div>
+                  <dt>Soluție</dt>
+                  <dd>Curățare și pastă termică nouă</dd>
+                </div>
+              </dl>
+              <p class="ticket-total"><span>Manoperă</span><strong>100 RON</strong></p>
+              <p class="ticket-stamp">Preț confirmat înainte de lucru</p>
+            </aside>
           </div>
+          <ul class="facts">
+            <li><strong>Gratuit</strong><span>diagnosticul la reparații</span></li>
+            <li><strong>5,0 <span class="star" aria-hidden="true">★</span></strong><span>din recenziile Google</span></li>
+            <li><strong>9–18</strong><span>luni–sâmbătă, cu programare</span></li>
+          </ul>
         </div>
       </section>
 
-      <section class="section section-alt" id="servicii" aria-labelledby="servicii-heading">
+      <section class="section" id="servicii" aria-labelledby="servicii-heading">
         <div class="container">
-          <h2 class="section-title" id="servicii-heading">Servicii și prețuri orientative</h2>
-          <p class="section-lead">
-            Mai jos sunt câteva exemple de manoperă și ce intră la fiecare, plus ce pot face la PC, laptop sau consolă.
-            Dacă nu găsești exact situația ta, scrii sau suni și vedem.
-          </p>
-
-          <h3 class="subsection-title">Ce cer cel mai des</h3>
-          <p class="subsection-lead">
-            La instalare, curățare și upgrade SSD, prețul e manopera. SSD-ul și piesele se adaugă separat.
-            La reparații, diagnosticul e gratuit.
-          </p>
-          <ul class="offer-price-grid">
-            <li class="offer-price-card">
-              <h4 class="offer-price-name">Instalare Windows + Office</h4>
-              <p class="offer-price-for">
-                Când vrei calculatorul gata de lucru: Windows curat și Office instalat, fără o după-amiază pierdută.
-              </p>
-              <ul class="offer-price-includes">
-                <li>Windows 10 sau 11, instalare curată</li>
-                <li>Office instalat și activat</li>
-                <li>Drivere, actualizări și fișierele importante, cum stabilim înainte</li>
-              </ul>
-              <p class="offer-price-amount">90 RON</p>
+          <div class="section-head">
+            <h2 class="section-title" id="servicii-heading">Servicii și prețuri</h2>
+            <p class="section-lead">Alege ce seamănă cu problema ta. PC desktop, laptop și console, în Dej și împrejurimi.</p>
+          </div>
+          <ul class="service-grid">
+            <li>
+              <a class="service-card" href="/curatare-laptop-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0z" /><path d="M12 9v8" /></svg></span>
+                  <span class="service-price">100 RON</span>
+                </span>
+                <h3>Curățare și pastă termică</h3>
+                <p>Se încinge, ventilatorul urlă sau se oprește singur. Laptop, PC sau consolă.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
             </li>
-            <li class="offer-price-card">
-              <h4 class="offer-price-name">Curățare + schimbare pastă termică</h4>
-              <p class="offer-price-for">
-                Când ventilatorul urlă, se încinge, se închide singur sau pierde din viteză — laptop, desktop sau consolă.
-              </p>
-              <ul class="offer-price-includes">
-                <li>Curățare completă de praf</li>
-                <li>Pastă termică nouă pe procesor și, unde există, pe placa video</li>
-                <li>Verificare temperaturi după ce îl închid la loc</li>
-              </ul>
-              <p class="offer-price-amount">100 RON</p>
+            <li>
+              <a class="service-card" href="/instalare-windows-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1" /><rect x="13" y="4" width="7" height="7" rx="1" /><rect x="4" y="13" width="7" height="7" rx="1" /><rect x="13" y="13" width="7" height="7" rx="1" /></svg></span>
+                  <span class="service-price">90 RON</span>
+                </span>
+                <h3>Instalare Windows + Office</h3>
+                <p>Erori, reclame, merge greu? Instalare curată, cu fișierele tale păstrate.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
             </li>
-            <li class="offer-price-card">
-              <h4 class="offer-price-name">Upgrade SSD</h4>
-              <p class="offer-price-for">
-                Când calculatorul pornește în minute, se blochează la programe sau încă are disc vechi.
-              </p>
-              <ul class="offer-price-includes">
-                <li>Mut Windows-ul și fișierele pe SSD</li>
-                <li>Montaj în laptop, PC sau consolă, unde modelul permite</li>
-                <li>Verificare că pornește corect</li>
-                <li>SSD-ul nu intră în preț</li>
-              </ul>
-              <p class="offer-price-amount">100 RON</p>
+            <li>
+              <a class="service-card" href="/upgrade-ssd-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H2" /><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" /><path d="M6 16h.01M10 16h.01" /></svg></span>
+                  <span class="service-price">100 RON<small>SSD-ul separat</small></span>
+                </span>
+                <h3>Upgrade SSD</h3>
+                <p>Pornește în minute și se blochează la programe. Mut tot pe SSD, nu reinstalezi nimic.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
             </li>
-            <li class="offer-price-card">
-              <h4 class="offer-price-name">Reparații laptop, PC, consolă</h4>
-              <p class="offer-price-for">
-                Când nu pornește, nu are imagine, face zgomote sau nu știi dacă merită băgați banii.
-              </p>
-              <ul class="offer-price-includes">
-                <li>Laptop, desktop sau consolă</li>
-                <li>Diagnostic gratuit, înainte de orice cost</li>
-                <li>Îți spun ce e stricat, ce merită schimbat și cât costă</li>
-              </ul>
-              <p class="offer-price-amount">Diagnostic gratuit</p>
+            <li>
+              <a class="service-card" href="/reparatii-laptop-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2" /><path d="M2 20h20" /></svg></span>
+                  <span class="service-price">Gratuit<small>diagnosticul</small></span>
+                </span>
+                <h3>Reparații laptop</h3>
+                <p>Nu pornește, ecran spart, tastatură, baterie umflată, mufă de alimentare, lichid vărsat.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="service-card" href="/service-pc-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8M12 17v4" /></svg></span>
+                  <span class="service-price">Gratuit<small>diagnosticul</small></span>
+                </span>
+                <h3>Service PC desktop</h3>
+                <p>Se restartează, ecran albastru, fără imagine. Sursă, memorie, stocare, răcire, upgrade.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="service-card" href="/reparatii-console-dej/">
+                <span class="service-top">
+                  <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="5" /><path d="M7 12h4M9 10v4M15.5 11h.01M17.5 13h.01" /></svg></span>
+                  <span class="service-price">100 RON<small>curățarea</small></span>
+                </span>
+                <h3>Console</h3>
+                <p>PlayStation, Xbox, Nintendo: zgomot, supraîncălzire, HDMI, disc, erori la pornire.</p>
+                <span class="service-more">Detalii <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
             </li>
           </ul>
-
-          <h3 class="subsection-title subsection-title--spaced">Ce fac concret</h3>
-          <p class="subsection-lead">
-            La fiecare categorie am pus pe scurt; apeși „Mai mult” dacă vrei detalii până ne vedem.
-          </p>
-          <div class="servicii-grid" id="serviciiGrid">
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" />
-                  <path d="M8 21h8" />
-                  <path d="M12 17v4" />
-                </svg>
-              </div>
-              <h3>PC desktop</h3>
-              <p class="serviciu-detail">
-                Turnuri pentru birou sau gaming: identific ce componentă cedează, schimb sursă, memorie, stocare sau
-                răcire și verific stabilitatea după montaj. Îți explic și dacă merită upgrade vs. platformă nouă.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Montaj curat, cablaj ordonat, teste de temperatură și stres unde e cazul. Te ajut să comanzi piese compatibile
-                dacă vrei să aduci tu materialul.
-              </p>
-            </article>
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="5" y="2" width="14" height="20" rx="2" />
-                  <path d="M5 16h14" />
-                  <circle cx="12" cy="19" r="0.5" fill="currentColor" />
-                </svg>
-              </div>
-              <h3>Laptop</h3>
-              <p class="serviciu-detail">
-                Ecran spart, tastatură care sărea, baterie umflată, mufă de alimentare jucăușă, laptop după lichid: toate
-                intră aici. Înainte să desfac, îți spun la ce te expui și ce merită schimbat.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Multe încălziri și ventilator la maxim vin din praf și pastă uscată; curățarea periodică poate prelungi viața
-                plăcii și a ventilatoarelor.
-              </p>
-            </article>
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M6 11h4v9H6zM14 7h4v13h-4z" />
-                  <path d="M10 4h4v3h-4z" />
-                </svg>
-              </div>
-              <h3>Console</h3>
-              <p class="serviciu-detail">
-                PlayStation, Xbox, Nintendo: curățare internă, înlocuire pastă termică, probleme de disc sau HDMI, erori la
-                pornire. Îți spun dacă e reparație sau doar întreținere profilactică.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Uneori e o singură piesă; alteori la o consolă mai veche ajunge curățare și un SSD dacă se poate pe modelul tău.
-                Fără „îți garantez minuni”.
-              </p>
-            </article>
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="3" />
-                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-                </svg>
-              </div>
-              <h3>Curățare &amp; întreținere</h3>
-              <p class="serviciu-detail">
-                Praf în cooler, ventilatoare care vibrează, pastă uscată după ani: le fac metodic, cu test după ce închid la loc,
-                ca să nu mai ai temperaturi și zgomot exagerate la birou sau acasă.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Îți las câteva recomandări simple (suprafață, aerisire) ca să nu revii prea des pentru același motiv.
-              </p>
-            </article>
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="4" width="18" height="14" rx="2" />
-                  <path d="M7 8h6M7 12h10M7 16h8" />
-                </svg>
-              </div>
-              <h3>Software</h3>
-              <p class="serviciu-detail">
-                Windows sau Linux, drivere, suite Office, antivirus, configurare conturi. Fac backup înainte de
-                reinstalări și îți explic ce s-a mutat sau recreat.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Recuperare date doar unde e rezonabil să încerc; nu promit minuni pe discuri mecanice grav avariate.
-              </p>
-            </article>
-            <article class="serviciu-card">
-              <div class="serviciu-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-                  <path d="M12 12v9" />
-                  <path d="M12 12H3" />
-                </svg>
-              </div>
-              <h3>Consultanță</h3>
-              <p class="serviciu-detail">
-                Când nu e clar dacă merită reparatul sau e timpul de aparat nou, îți pun opțiunile pe masă cu buget și
-                durată de viață estimată. Fără presiune să alegi „varianta scumpă”.
-              </p>
-              <button type="button" class="serviciu-toggle" aria-expanded="false">Mai mult</button>
-              <p class="serviciu-extra">
-                Te pot ajuta și cu lista de piese înainte să comanzi online, ca să eviți surprize de compatibilitate.
-              </p>
-            </article>
-          </div>
-          <p class="servicii-footer">
-            Nu aplic același checklist la toată lumea; adaptez după ce ai tu pe masă.
-          </p>
-        </div>
-      </section>
-
-      <section class="section" id="despre">
-        <div class="container">
-          <h2 class="section-title">Despre mine</h2>
-          <p class="section-lead">
-            Cine sunt și cum lucrez, în două minute de citit.
-          </p>
-          <div class="despre-layout">
-            <div class="despre-badge">
-              <img
-                class="despre-logo"
-                src="Logo Transparent Dark Brown BG.svg"
-                width="88"
-                height="88"
-                alt="Logo CM Service"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="despre-badge-ring" aria-hidden="true"></span>
-            </div>
-            <div class="despre-content">
-              <p>
-                Sunt <strong>Mare Cosmin</strong>. La <strong>CM Service</strong> eu răspund la mesaje, fac diagnosticul și îți zic
-                dacă merită băgați banii sau nu.
-              </p>
-              <p>
-                Îmi plac lucrurile făcute bine din prima: cablaj ordonat, pastă termică pusă cum trebuie, teste după montaj.
-                Nu-mi place să pleci cu „s-a reparat pe jumătate”; prefer să pleci liniștit.
-              </p>
-              <p>
-                Dacă e ceva ce nu e pe mâna mea, îți pot recomanda pe cineva. Scopul e să ai un dispozitiv care merge,
-                nu să îți bag pe gât un serviciu.
-              </p>
-              <div class="despre-meta">
-                <h3>De ce merită să treci pe la mine</h3>
-                <ul>
-                  <li>PC desktop, laptop, console: hardware, curățare, upgrade-uri, software</li>
-                  <li>vorbesc calm, fără să te îngrop în jargon dacă nu vrei</li>
-                  <li>vorbești cu mine, cu cel care repară, nu cu un call center</li>
-                </ul>
-              </div>
-            </div>
+          <div class="price-foot">
+            <p>Prețurile sunt pentru manoperă. Piesele se adaugă separat.</p>
+            <p>Nu știi dacă merită reparat? <a class="text-link" href="#contact">Întreabă-mă</a></p>
           </div>
         </div>
       </section>
 
-      <section class="section" id="cum-lucram">
+      <section class="section section-tight" id="cum-lucram" aria-labelledby="cum-lucram-heading">
         <div class="container">
-          <h2 class="section-title">Cum lucrăm împreună</h2>
-          <p class="section-lead">
-            Pe scurt, ca să știi la ce să te aștepți înainte să îmi lași dispozitivul.
-          </p>
-          <div class="experience-list">
-            <details class="experience-item">
-              <summary class="experience-summary">
-                <span class="experience-org">Pasul 1</span>
-                <span class="experience-role">Ne auzim</span>
-                <span class="experience-dates">mesaj sau telefon</span>
-                <span class="experience-chevron" aria-hidden="true"></span>
-              </summary>
-              <div class="experience-body">
-                <p>
-                  Îmi spui ce auzi, ce vezi pe ecran, de când. Cu cât e mai clar, cu atât merg mai repede la fondul problemei.
-                  Nu îți cer roman, doar ce știi tu.
-                </p>
-              </div>
-            </details>
-            <details class="experience-item">
-              <summary class="experience-summary">
-                <span class="experience-org">Pasul 2</span>
-                <span class="experience-role">Diagnostic &amp; ofertă</span>
-                <span class="experience-dates">înainte de costuri mari</span>
-                <span class="experience-chevron" aria-hidden="true"></span>
-              </summary>
-              <div class="experience-body">
-                <p>
-                  Verific, îți spun ce am găsit și ce opțiuni ai (reparație, înlocuire piesă, sau „nu merită”). Abia apoi
-                  continuăm cum e ok pentru tine.
-                </p>
-              </div>
-            </details>
-            <details class="experience-item">
-              <summary class="experience-summary">
-                <span class="experience-org">Pasul 3</span>
-                <span class="experience-role">Intervenție &amp; predare</span>
-                <span class="experience-dates">cu teste după</span>
-                <span class="experience-chevron" aria-hidden="true"></span>
-              </summary>
-              <div class="experience-body">
-                <p>
-                  Fac treaba, testez, îți explic pe scurt ce s-a schimbat și ce poți face tu data viitoare ca să dureze mai
-                  bine.
-                </p>
-              </div>
-            </details>
+          <div class="section-head">
+            <h2 class="section-title" id="cum-lucram-heading">Cum lucrez</h2>
+            <p class="section-lead">Știi prețul și durata înainte să încep. Fără surprize la final.</p>
           </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">01</span>
+              <h3>Ne auzim</h3>
+              <p>
+                Îmi spui la telefon sau pe mesaj ce se întâmplă și de când. Stabilim atunci unde și când îmi lași
+                dispozitivul, în Dej sau într-un punct convenabil din zonă.
+              </p>
+            </li>
+            <li class="step">
+              <span class="step-num">02</span>
+              <h3>Diagnostic și ofertă</h3>
+              <p>
+                Verific și îți spun ce am găsit și ce opțiuni ai: reparație, piesă nouă sau „nu merită”. Abia apoi
+                continuăm, cum e ok pentru tine.
+              </p>
+            </li>
+            <li class="step">
+              <span class="step-num">03</span>
+              <h3>Reparație și predare</h3>
+              <p>Fac treaba, testez și îți explic pe scurt ce s-a schimbat și ce poți face ca să dureze mai mult.</p>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <section class="section" id="recenzii" aria-labelledby="recenzii-heading">
+      <section class="section section-sand" id="recenzii" aria-labelledby="recenzii-heading">
         <div class="container">
-          <h2 class="section-title" id="recenzii-heading">Recenzii Google</h2>
-          <p class="section-lead">
-            Ce spun clienții care au trecut pe la CM Service — recenzii reale de pe Google Maps.
-          </p>
+          <div class="section-head">
+            <h2 class="section-title" id="recenzii-heading">Ce spun clienții</h2>
+            <p class="rating">5,0 <span class="star" aria-label="din 5 stele">★★★★★</span> pe Google</p>
+          </div>
           <ul class="reviews-grid">
-            <li class="review-card">
-              <div class="review-stars" aria-label="5 stele din 5">
-                <span aria-hidden="true">★★★★★</span>
-              </div>
+            <li class="review">
               <blockquote class="review-quote">
                 <p>
-                  Am avut probleme cu temperatura procesorului, așa că am apelat la Cosmin și a schimbat pasta
+                  „Am avut probleme cu temperatura procesorului, așa că am apelat la Cosmin și a schimbat pasta
                   termoconductoare, aplicând-o cum trebuie folosind cantitatea necesară de pastă, nici prea multă nici
-                  prea puțină. Foarte mulțumit de servicii, din partea casei mi-a oferit o curățare a mufelor de la
-                  placa de bază.
+                  prea puțină. Foarte mulțumit de servicii. (…)”
                 </p>
               </blockquote>
-              <footer class="review-meta">
-                <cite class="review-author">Catalin Sandu</cite>
-                <span class="review-date">acum o săptămână</span>
-              </footer>
+              <p class="review-meta"><cite class="review-author">Catalin Sandu</cite> · iunie 2026</p>
             </li>
-            <li class="review-card">
-              <div class="review-stars" aria-label="5 stele din 5">
-                <span aria-hidden="true">★★★★★</span>
-              </div>
+            <li class="review">
               <blockquote class="review-quote">
                 <p>
-                  Recomand cu încredere pentru orice instalări. Windows, Office, imprimante, etc. M-a ajutat pentru
-                  firmă și a lucrat perfect, profesionist și un preț foarte bun.
+                  „Recomand cu încredere pentru orice instalări. Windows, Office, imprimante, etc. M-a ajutat pentru firmă
+                  și a lucrat perfect, profesionist și un preț foarte bun.”
                 </p>
               </blockquote>
-              <footer class="review-meta">
-                <cite class="review-author">Cosmina Muresan</cite>
-                <span class="review-date">acum o săptămână</span>
-              </footer>
+              <p class="review-meta"><cite class="review-author">Cosmina Muresan</cite> · iunie 2026</p>
             </li>
-            <li class="review-card">
-              <div class="review-stars" aria-label="5 stele din 5">
-                <span aria-hidden="true">★★★★★</span>
-              </div>
+            <li class="review">
               <blockquote class="review-quote">
                 <p>
-                  Am avut o problemă cu PC-ul și am apelat la CM Service Dej. Cosmin a fost foarte profesionist, mi-a
-                  explicat clar care este problema și ce soluții există, fără să încerce să mă taxeze inutil. M-a bucurat
-                  faptul că evaluarea/diagnoza a fost gratuită, iar prețurile pentru reparație au fost chiar accesibile.
-                  Serviciul a fost rapid și corect, iar calculatorul merge perfect acum. Recomand cu încredere pentru
-                  oricine are nevoie de un service PC serios în Dej.
+                  „(…) Cosmin a fost foarte profesionist, mi-a explicat clar care este problema și ce soluții există, fără să
+                  încerce să mă taxeze inutil. (…) Serviciul a fost rapid și corect, iar calculatorul merge perfect acum.”
                 </p>
               </blockquote>
-              <footer class="review-meta">
-                <cite class="review-author">Simone Marton</cite>
-                <span class="review-date">acum o lună</span>
-              </footer>
+              <p class="review-meta"><cite class="review-author">Simone Marton</cite> · mai 2026</p>
             </li>
           </ul>
-          <p class="reviews-cta muted small">
-            Ai lucrat cu mine și vrei să lași o impresie?
-            <a href="https://share.google/tjEWP1IVVVAz4ZmRv" target="_blank" rel="noopener noreferrer"
-              >Lasă o recenzie pe Google Maps</a
-            >.
+          <p class="reviews-cta">
+            Ai lucrat cu mine?
+            <a href="https://share.google/tjEWP1IVVVAz4ZmRv" target="_blank" rel="noopener noreferrer">Lasă o recenzie pe Google Maps</a>
           </p>
         </div>
       </section>
 
-      <section class="section section-alt" id="contact">
-        <div class="container">
-          <h2 class="section-title">Contact</h2>
-          <p class="contact-intro">
-            Spune-mi pe scurt ce nu merge și cum să te sun sau să îți scriu înapoi. Poți folosi formularul, emailul,
-            telefonul sau WhatsApp — ce îți e mai la îndemână.
-          </p>
-          <p class="contact-pickup">
-            <strong>Predare și ridicare:</strong> stabilim împreună la telefon sau pe mesaj (în Dej sau punct convenabil
-            în zonă), ca să știi dinainte unde și când ne vedem cu dispozitivul.
-          </p>
-          <div class="contact-grid">
-            <div class="contact-panel">
-              <p class="contact-panel-lead">
-                Trimite un mesaj din formularul de mai jos — ajunge direct la mine. Răspund când pot, de regulă în aceeași
-                zi lucrătoare. Datele de contact sunt și în coloana din dreapta.
-              </p>
-              <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
-                <input type="hidden" name="access_key" value="ce247b36-3664-45f6-8c38-0ea4a469ab83" />
-                <input
-                  type="checkbox"
-                  name="botcheck"
-                  class="contact-form-hp"
-                  tabindex="-1"
-                  autocomplete="off"
-                  aria-hidden="true"
-                />
+      <section class="section" id="despre" aria-labelledby="despre-heading">
+        <div class="container about">
+          <div>
+            <h2 class="about-statement" id="despre-heading">Vorbești direct cu cel care repară, nu cu un call center.</h2>
+            <div class="about-sign">
+              <img src="/Logo Transparent White BG.svg" width="48" height="48" alt="" loading="lazy" />
+              <div>
+                <strong>Mare Cosmin</strong>
+                <span>Tehnician, CM Service</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text">
+            <p>
+              La CM Service eu răspund la mesaje, fac diagnosticul și îți zic dacă merită băgați banii sau nu.
+            </p>
+            <p>
+              Îmi plac lucrurile făcute bine din prima: cablaj ordonat, pastă termică pusă cum trebuie, teste după montaj.
+              Nu-mi place să pleci cu „s-a reparat pe jumătate”; prefer să pleci liniștit.
+            </p>
+            <p>
+              Dacă e ceva ce nu e pe mâna mea, îți pot recomanda pe cineva. Scopul e să ai un dispozitiv care merge, nu să
+              îți bag pe gât un serviciu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="intrebari" aria-labelledby="intrebari-heading">
+        <div class="container faq-layout">
+          <div class="section-head">
+            <h2 class="section-title" id="intrebari-heading">Întrebări frecvente</h2>
+            <p class="section-lead">Nu găsești răspunsul? <a class="text-link" href="#contact">Scrie-mi</a> și îți răspund de regulă în aceeași zi lucrătoare.</p>
+          </div>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Cât costă diagnosticul?</summary>
+              <div class="faq-body">
+                <p>
+                  La reparații, diagnosticul e gratuit. Îți spun ce e stricat, ce merită schimbat și cât costă înainte de
+                  orice cost. Dacă nu ești de acord cu prețul, nu plătești nimic.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Piesele sunt incluse în preț?</summary>
+              <div class="faq-body">
+                <p>
+                  Nu. Prețurile de pe site sunt pentru manoperă. Piesele, de exemplu SSD-ul, se plătesc separat. Dacă vrei
+                  să le cumperi tu, te ajut să alegi unele compatibile cu modelul tău.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Cât durează o reparație?</summary>
+              <div class="faq-body">
+                <p>
+                  Depinde de problemă și de piese. După diagnostic îți spun cât durează, împreună cu prețul, ca să știi de la
+                  început când îți primești dispozitivul înapoi.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Îmi pierd datele?</summary>
+              <div class="faq-body">
+                <p>
+                  Înainte de orice reinstalare stabilim ce fișiere păstrăm și fac backup. La final îți explic ce s-a mutat
+                  sau ce s-a recreat.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Merită reparat un laptop vechi?</summary>
+              <div class="faq-body">
+                <p>
+                  Uneori da, alteori nu. Îți pun opțiunile pe masă, cu buget și durată de viață estimată, fără presiune.
+                  Multe laptopuri lente revin la viață cu o <a href="/curatare-laptop-dej/">curățare</a> și un
+                  <a href="/upgrade-ssd-dej/">SSD</a>; dacă reparația nu merită, îți spun direct.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Unde las dispozitivul și când lucrezi?</summary>
+              <div class="faq-body">
+                <p>
+                  Lucrez luni–sâmbătă, 9–18, cu programare. Predarea și ridicarea le stabilim la telefon sau pe mesaj, în
+                  Dej sau într-un punct convenabil din zonă.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Repari și console?</summary>
+              <div class="faq-body">
+                <p>
+                  Da: PlayStation, Xbox și Nintendo. Curățare internă, pastă termică nouă, probleme de disc sau HDMI și
+                  erori la pornire. Detalii pe pagina de <a href="/reparatii-console-dej/">reparații console</a>.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact">
+          <div>
+            <h2 class="section-title" id="contact-heading">Spune-mi ce nu merge</h2>
+            <p class="contact-lead">Sună, scrie pe WhatsApp sau lasă un mesaj. Răspund de regulă în aceeași zi lucrătoare.</p>
+            <a class="contact-phone" href="tel:+40750204780">0750 204 780</a>
+            <ul class="contact-lines">
+              <li><span>WhatsApp</span><span><a class="text-link" href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service." target="_blank" rel="noopener noreferrer">Scrie-mi pe WhatsApp</a> — poți trimite și poze</span></li>
+              <li><span>Email</span><span><a class="text-link" href="mailto:contact@cmservice.ro">contact@cmservice.ro</a></span></li>
+              <li><span>Program</span><span>Luni–sâmbătă, 9–18, cu programare</span></li>
+              <li>
+                <span>Zonă</span
+                ><span
+                  >Dej, județul Cluj. Predarea și ridicarea le stabilim împreună ·
+                  <a href="https://www.openstreetmap.org/search?query=Dej%2C%20Cluj%2C%20Romania" target="_blank" rel="noopener noreferrer">hartă</a></span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-panel">
+            <h3>Trimite un mesaj</h3>
+            <p class="contact-panel-lead">Ajunge direct la mine. Îți răspund pe telefon sau email, cum preferi.</p>
+            <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <input type="hidden" name="access_key" value="ce247b36-3664-45f6-8c38-0ea4a469ab83" />
+              <input type="checkbox" name="botcheck" class="contact-form-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="contact-form-row">
                 <div class="contact-form-field">
                   <label for="contactName">Nume</label>
-                  <input
-                    id="contactName"
-                    name="name"
-                    type="text"
-                    required
-                    maxlength="120"
-                    autocomplete="name"
-                    placeholder="Cum te numești"
-                  />
-                </div>
-                <div class="contact-form-field">
-                  <label for="contactEmail">Email</label>
-                  <input
-                    id="contactEmail"
-                    name="email"
-                    type="email"
-                    required
-                    maxlength="254"
-                    autocomplete="email"
-                    placeholder="adresa@email.com"
-                  />
+                  <input id="contactName" name="name" type="text" required maxlength="120" autocomplete="name" />
                 </div>
                 <div class="contact-form-field">
                   <label for="contactPhone">Telefon <span class="contact-form-optional">(opțional)</span></label>
-                  <input
-                    id="contactPhone"
-                    name="phone"
-                    type="tel"
-                    maxlength="40"
-                    autocomplete="tel"
-                    placeholder="+40 …"
-                  />
-                </div>
-                <div class="contact-form-field">
-                  <label for="contactMessage">Mesaj</label>
-                  <textarea
-                    id="contactMessage"
-                    name="message"
-                    required
-                    rows="5"
-                    maxlength="4000"
-                    placeholder="Descrie pe scurt problema sau întrebarea."
-                  ></textarea>
-                </div>
-                <div class="contact-form-field contact-form-consent">
-                  <label class="contact-form-consent-label" for="contactConsent">
-                    <input type="checkbox" id="contactConsent" name="consent" required value="yes" />
-                    <span
-                      >Am citit
-                      <a href="politica-confidentialitate.html">politica de confidențialitate</a> și sunt de acord cu
-                      prelucrarea datelor mele pentru a răspunde solicitării.</span
-                    >
-                  </label>
-                </div>
-                <p class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite" hidden></p>
-                <button type="submit" class="btn btn-primary btn-full" id="contactFormSubmit">
-                  Trimite mesajul
-                </button>
-              </form>
-            </div>
-            <div class="contact-info">
-              <div class="contact-item">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M4 4h16v16H4z" />
-                  <path d="m22 6-10 7L2 6" />
-                </svg>
-                <div>
-                  <a href="mailto:contact@cmservice.ro">contact@cmservice.ro</a>
+                  <input id="contactPhone" name="phone" type="tel" maxlength="40" autocomplete="tel" />
                 </div>
               </div>
-              <div class="contact-item">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-                <div>
-                  <a href="tel:+40750204780">+40 750 204 780</a>
-                </div>
+              <div class="contact-form-field">
+                <label for="contactEmail">Email</label>
+                <input id="contactEmail" name="email" type="email" required maxlength="254" autocomplete="email" />
               </div>
-              <div class="contact-item">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                </svg>
-                <div>
-                  <a href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service." target="_blank" rel="noopener noreferrer">WhatsApp (același număr)</a>
-                </div>
+              <div class="contact-form-field">
+                <label for="contactMessage">Ce nu merge?</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  required
+                  rows="5"
+                  maxlength="4000"
+                  placeholder="Ex.: laptop Lenovo, se încinge și se oprește în jocuri de câteva săptămâni."
+                ></textarea>
               </div>
-              <div class="contact-item">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <circle cx="12" cy="11" r="3" />
-                  <path d="M17.657 16.657 16 15M6.343 16.657 8 15" />
-                  <path d="M12 22s8-4.5 8-11a8 8 0 1 0-16 0c0 6.5 8 11 8 11z" />
-                </svg>
-                <div>
-                  <span>Dej, județul Cluj</span>
-                  <p class="contact-map muted small">
-                    <a href="https://www.openstreetmap.org/search?query=Dej%2C%20Cluj%2C%20Romania" target="_blank" rel="noopener noreferrer">Deschide harta</a>
-                  </p>
-                </div>
+              <div class="contact-form-field">
+                <label class="contact-form-consent-label" for="contactConsent">
+                  <input type="checkbox" id="contactConsent" name="consent" required value="yes" />
+                  <span
+                    >Am citit <a href="politica-confidentialitate.html">politica de confidențialitate</a> și sunt de acord
+                    cu prelucrarea datelor mele pentru a răspunde solicitării.</span
+                  >
+                </label>
               </div>
-            </div>
+              <p class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite" hidden></p>
+              <button type="submit" class="btn btn-primary btn-full" id="contactFormSubmit">Trimite mesajul</button>
+            </form>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-row-top">
-          <div class="footer-brand">
-            <img src="Logo Transparent Dark Brown BG.svg" alt="Logo CM Service" width="40" height="40" />
-            <div>
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <div class="footer-brand">
+              <img src="/Logo Transparent Dark Brown BG.svg" alt="" width="40" height="40" />
               <p class="footer-name">CM Service</p>
-              <p class="footer-meta">Mare Cosmin · Dej, Cluj</p>
             </div>
+            <p class="footer-about">Reparații PC, laptop și console în Dej, județul Cluj. Mare Cosmin.</p>
           </div>
-          <p class="footer-copy">
-            © <span id="year"></span> CM Service. Toate drepturile rezervate.
-            <a class="footer-legal" href="politica-confidentialitate.html">Confidențialitate</a>
-            <a class="footer-legal footer-related" href="https://sinaiacazari.ro/" rel="noopener noreferrer">sinaiacazari.ro</a>
-          </p>
+          <nav aria-labelledby="footer-services-heading">
+            <h2 id="footer-services-heading">Servicii</h2>
+            <ul class="footer-list">
+              <li><a href="/reparatii-laptop-dej/">Reparații laptop</a></li>
+              <li><a href="/service-pc-dej/">Service PC desktop</a></li>
+              <li><a href="/reparatii-console-dej/">Console</a></li>
+              <li><a href="/curatare-laptop-dej/">Curățare + pastă termică</a></li>
+              <li><a href="/instalare-windows-dej/">Instalare Windows + Office</a></li>
+              <li><a href="/upgrade-ssd-dej/">Upgrade SSD</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Contact</h2>
+            <ul class="footer-list">
+              <li><a href="tel:+40750204780">0750 204 780</a></li>
+              <li><a href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+              <li><a href="mailto:contact@cmservice.ro">contact@cmservice.ro</a></li>
+              <li>Luni–sâmbătă, 9–18</li>
+            </ul>
+          </div>
         </div>
-        <div class="footer-share" role="group" aria-label="Distribuie pagina">
-          <span class="footer-share-label">Distribuie</span>
-          <button type="button" class="footer-share-btn" id="copyPageLink">Copiază link</button>
-          <a
-            class="footer-share-btn"
-            id="whatsappShareLink"
-            href="https://wa.me/?text="
-            target="_blank"
-            rel="noopener noreferrer"
-            >Trimite pe WhatsApp</a>
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> CM Service. Toate drepturile rezervate.</p>
+          <div class="footer-bottom-links">
+            <a href="/politica-confidentialitate.html">Confidențialitate</a>
+            <button type="button" class="footer-share-btn" id="copyPageLink">Copiază link</button>
+            <a class="footer-share-btn" id="whatsappShareLink" href="https://wa.me/?text=" target="_blank" rel="noopener noreferrer">Trimite pe WhatsApp</a>
+            <a class="footer-related" href="https://sinaiacazari.ro/" rel="noopener noreferrer">sinaiacazari.ro</a>
+          </div>
         </div>
       </div>
     </footer>
 
     <div class="mobile-cta" id="mobileCta" role="region" aria-label="Contact rapid">
       <a class="mobile-cta-btn mobile-cta-phone" href="tel:+40750204780">Sună acum</a>
-      <a
-        class="mobile-cta-btn mobile-cta-wa"
-        href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service."
-        target="_blank"
-        rel="noopener noreferrer"
-        >WhatsApp</a>
+      <a class="mobile-cta-btn mobile-cta-wa" href="https://wa.me/40750204780?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20de%20pe%20site-ul%20CM%20Service." target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
 
     <script src="script.js" defer></script>
