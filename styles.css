@@ -1288,10 +1288,6 @@ dd {
   color: var(--on-dark);
 }
 
-.site-footer .footer-related {
-  opacity: 0.6;
-}
-
 /* --- Bara mobilă de contact --- */
 .mobile-cta {
   display: none;
